@@ -1,0 +1,8 @@
+[{
+  "modid": "gearrender",
+  "name": "Gear Render Kaczka",
+  "description": "GUI z graczami po RTP, ich itemami i auto /tpa.",
+  "version": "1.0",
+  "mcversion": "1.12.2",
+  "authorList": ["Kaczka"]
+}]
